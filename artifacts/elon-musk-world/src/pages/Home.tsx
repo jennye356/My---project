@@ -17,7 +17,7 @@ import dogelogo from "@assets/IMG_9446_1778042538509.jpeg";
 import elonTrumpOval from "@assets/IMG_9456_1778042538509.jpeg";
 import magaBanner from "@assets/IMG_9438_1778042538509.jpeg";
 
-const WHATSAPP = "https://wa.me/14729212566";
+const WHATSAPP = "https://wa.me/14709212566";
 
 const investmentData = [
   { year: "2019", price: 23 },
@@ -179,6 +179,26 @@ function NavBar() {
 /* ══════════════════════════════════════════════════════════════
    HOME PAGE
 ══════════════════════════════════════════════════════════════ */
+function ScrollToTop() {
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    const fn = () => setVisible(window.scrollY > 400);
+    window.addEventListener("scroll", fn);
+    return () => window.removeEventListener("scroll", fn);
+  }, []);
+  if (!visible) return null;
+  return (
+    <button
+      onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      className="fixed bottom-28 right-6 z-50 w-12 h-12 rounded-full flex items-center justify-center text-white font-black text-xl transition-all hover:scale-110"
+      style={{ background: "rgba(220,38,38,0.85)", boxShadow: "0 0 20px rgba(220,38,38,0.5)", backdropFilter: "blur(8px)", border: "1px solid rgba(220,38,38,0.4)" }}
+      aria-label="Scroll to top"
+    >
+      ↑
+    </button>
+  );
+}
+
 export default function Home() {
   return (
     <div className="min-h-screen text-white overflow-x-hidden" style={{ background: "#060208", fontFamily: "'Inter', sans-serif" }}>
@@ -1412,6 +1432,8 @@ export default function Home() {
           </div>
         </div>
       </footer>
+
+      <ScrollToTop />
 
       {/* ── Floating WhatsApp sticky button ── */}
       <a
