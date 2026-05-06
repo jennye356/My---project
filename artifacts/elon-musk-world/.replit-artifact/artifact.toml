@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Welcome to Elon Musk World"
+version = "1.0.0"
+id = "artifacts/elon-musk-world"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25245
+
+[services.development]
+run = "pnpm --filter @workspace/elon-musk-world run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/elon-musk-world", "run", "build" ]
+publicDir = "artifacts/elon-musk-world/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25245"
+BASE_PATH = "/"
