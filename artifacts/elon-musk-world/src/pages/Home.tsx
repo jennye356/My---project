@@ -17,7 +17,7 @@ import dogelogo from "@assets/IMG_9446_1778042538509.jpeg";
 import elonTrumpOval from "@assets/IMG_9456_1778042538509.jpeg";
 import magaBanner from "@assets/IMG_9438_1778042538509.jpeg";
 
-const WHATSAPP = "https://wa.me/14155238886";
+const WHATSAPP = "https://wa.me/14729212566";
 
 const investmentData = [
   { year: "2019", price: 23 },
@@ -30,53 +30,17 @@ const investmentData = [
   { year: "2026", price: 412 },
 ];
 
-/* ─── Tesla car data with Unsplash images ─── */
+/* ─── Tesla car data ─── */
 const teslaModels = [
-  {
-    name: "Model 3", year: "2026", type: "New", price: "$38,990", monthly: "$2,000/mo",
-    desc: "The world's best-selling electric sedan. 358 miles of range. 0–60 mph in 3.1 seconds. Available in Standard Range, Long Range, and Performance variants.",
-    img: "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=500&q=80",
-  },
-  {
-    name: "Model Y", year: "2026", type: "New", price: "$43,990", monthly: "$2,200/mo",
-    desc: "America's favourite electric SUV. 330 miles of range. Seats up to seven passengers. Panoramic glass roof and a minimalist, spacious interior.",
-    img: "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=500&q=80",
-  },
-  {
-    name: "Model S", year: "2026", type: "New", price: "$74,990", monthly: "$3,100/mo",
-    desc: "Tesla's flagship luxury sedan. 405 miles of range. 0–60 mph in just 2.1 seconds. Plaid powertrain with three motors delivers 1,020 horsepower.",
-    img: "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=500&q=80",
-  },
-  {
-    name: "Model X", year: "2026", type: "New", price: "$79,990", monthly: "$3,300/mo",
-    desc: "The ultimate electric SUV with iconic Falcon Wing doors. 351 miles of range. Seats up to seven. Autopilot and Full Self-Driving capability included.",
-    img: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=500&q=80",
-  },
-  {
-    name: "Cybertruck", year: "2026", type: "New", price: "$49,990", monthly: "$2,500/mo",
-    desc: "The truck of the future. Bulletproof stainless steel exoskeleton. Over 500 miles of range. 0–60 mph in 2.6 seconds. Towing capacity of 11,000 lbs.",
-    img: "https://images.unsplash.com/photo-1617704548623-340376564e68?w=500&q=80",
-  },
-  {
-    name: "Roadster", year: "2026", type: "New", price: "$200,000", monthly: "$7,500/mo",
-    desc: "The fastest production car ever made. 0–60 mph in 1.9 seconds. 620 miles of range. Top speed exceeding 250 mph. The pinnacle of Elon Musk's vision.",
-    img: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500&q=80",
-  },
-  {
-    name: "Model 3 (Pre-Owned)", year: "2022", type: "Pre-Owned", price: "$24,990", monthly: "$2,000/mo",
-    desc: "Tesla certified pre-owned Model 3. Full factory warranty applied. Autopilot included. Thoroughly inspected and reconditioned to Tesla's highest standards.",
-    img: "https://images.unsplash.com/photo-1556800572-1b8aeef2c54f?w=500&q=80",
-  },
-  {
-    name: "Model Y (Pre-Owned)", year: "2023", type: "Pre-Owned", price: "$32,990", monthly: "$2,100/mo",
-    desc: "Low-mileage certified pre-owned Model Y. Panoramic roof, full Autopilot, and a comprehensive inspection report provided with every vehicle.",
-    img: "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=500&q=80",
-  },
-  {
-    name: "Model S (Pre-Owned)", year: "2022", type: "Pre-Owned", price: "$52,990", monthly: "$2,600/mo",
-    desc: "Long Range AWD certified pre-owned. Premium cream leather interior. Full Self-Driving capable. Every comfort of a new vehicle at a fraction of the price.",
-    img: "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=500&q=80",
-  },
+  { name: "Model 3", year: "2026", type: "New", price: "$38,990", monthly: "$2,000/mo", color: "#dc2626", desc: "The world's best-selling electric sedan. 358 miles of range. 0–60 mph in 3.1 seconds. Available in Standard Range, Long Range, and Performance variants." },
+  { name: "Model Y", year: "2026", type: "New", price: "$43,990", monthly: "$2,200/mo", color: "#b91c1c", desc: "America's favourite electric SUV. 330 miles of range. Seats up to seven passengers. Panoramic glass roof and a minimalist, spacious interior." },
+  { name: "Model S", year: "2026", type: "New", price: "$74,990", monthly: "$3,100/mo", color: "#991b1b", desc: "Tesla's flagship luxury sedan. 405 miles of range. 0–60 mph in just 2.1 seconds. Plaid powertrain with three motors delivers 1,020 horsepower." },
+  { name: "Model X", year: "2026", type: "New", price: "$79,990", monthly: "$3,300/mo", color: "#7f1d1d", desc: "The ultimate electric SUV with iconic Falcon Wing doors. 351 miles of range. Seats up to seven. Autopilot and Full Self-Driving capability included." },
+  { name: "Cybertruck", year: "2026", type: "New", price: "$49,990", monthly: "$2,500/mo", color: "#6b7280", desc: "The truck of the future. Bulletproof stainless steel exoskeleton. Over 500 miles of range. 0–60 mph in 2.6 seconds. Towing capacity of 11,000 lbs." },
+  { name: "Roadster", year: "2026", type: "New", price: "$200,000", monthly: "$7,500/mo", color: "#f43f5e", desc: "The fastest production car ever made. 0–60 mph in 1.9 seconds. 620 miles of range. Top speed exceeding 250 mph. The pinnacle of Elon Musk's vision." },
+  { name: "Model 3 (Pre-Owned)", year: "2022", type: "Pre-Owned", price: "$24,990", monthly: "$2,000/mo", color: "#dc2626", desc: "Tesla certified pre-owned Model 3. Full factory warranty applied. Autopilot included. Thoroughly inspected and reconditioned to Tesla's highest standards." },
+  { name: "Model Y (Pre-Owned)", year: "2023", type: "Pre-Owned", price: "$32,990", monthly: "$2,100/mo", color: "#b91c1c", desc: "Low-mileage certified pre-owned Model Y. Panoramic roof, full Autopilot, and a comprehensive inspection report provided with every vehicle." },
+  { name: "Model S (Pre-Owned)", year: "2022", type: "Pre-Owned", price: "$52,990", monthly: "$2,600/mo", color: "#991b1b", desc: "Long Range AWD certified pre-owned. Premium cream leather interior. Full Self-Driving capable. Every comfort of a new vehicle at a fraction of the price." },
 ];
 
 function StarRating({ count = 5 }: { count?: number }) {
@@ -282,7 +246,7 @@ export default function Home() {
         <div className="relative z-10 max-w-5xl mx-auto section-fade-in">
           <div className="inline-flex items-center gap-2 border border-red-500/40 bg-red-900/20 rounded-full px-5 py-2 text-red-300 text-sm font-semibold tracking-widest mb-8">
             <span className="w-2 h-2 rounded-full bg-red-400 animate-pulse" />
-            THE WORLD'S PREMIER ELON MUSK PORTAL · ESTABLISHED 2026
+            THE WORLD'S PREMIER ELON MUSK PORTAL · EST. 2002
           </div>
 
           <h1
@@ -715,7 +679,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* ── Car models with images ── */}
+          {/* ── Car models ── */}
           <h3 className="text-2xl font-black text-white mb-8 text-center">
             Order Your Tesla — New &amp; Pre-Owned Models
           </h3>
@@ -727,13 +691,13 @@ export default function Home() {
                 className="card-hover rounded-2xl overflow-hidden"
                 style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)" }}
               >
-                <div className="relative">
-                  <img
-                    src={car.img}
-                    alt={`Tesla ${car.name}`}
-                    className="w-full h-44 object-cover"
-                    onError={(e) => { (e.target as HTMLImageElement).src = teslaLogo; }}
-                  />
+                {/* Branded coloured header instead of image */}
+                <div
+                  className="relative h-36 flex flex-col items-center justify-center"
+                  style={{ background: `linear-gradient(135deg, ${car.color}22, ${car.color}44)`, borderBottom: `1px solid ${car.color}44` }}
+                >
+                  <SiTesla className="text-6xl mb-2" style={{ color: car.color }} />
+                  <span className="font-black text-white text-base tracking-wider" style={{ fontFamily: "Orbitron, sans-serif" }}>{car.name}</span>
                   <span
                     className={`absolute top-3 right-3 text-xs font-black px-3 py-1 rounded-full ${car.type === "New" ? "bg-green-600 text-white" : "bg-orange-600 text-white"}`}
                   >
@@ -741,10 +705,6 @@ export default function Home() {
                   </span>
                 </div>
                 <div className="p-5">
-                  <div className="flex items-center gap-2 mb-2">
-                    <SiTesla className="text-red-500 text-lg" />
-                    <span className="font-black text-white text-lg">{car.name}</span>
-                  </div>
                   <p className="text-gray-400 text-sm leading-relaxed mb-4">{car.desc}</p>
                   {/* Full price then monthly clearly below */}
                   <div className="rounded-xl p-4 mb-4" style={{ background: "rgba(220,38,38,0.08)", border: "1px solid rgba(220,38,38,0.2)" }}>
@@ -950,49 +910,106 @@ export default function Home() {
             ))}
           </div>
 
-          {/* Floating card visual */}
-          <div className="flex flex-col items-center gap-5 mb-10">
+          {/* Premium sample membership card */}
+          <div className="flex flex-col items-center gap-6 mb-10">
+            <div className="text-center mb-2">
+              <div className="text-yellow-400 font-bold tracking-widest text-sm mb-1">SAMPLE MEMBERSHIP CARD</div>
+              <p className="text-gray-500 text-sm">Your personalised card is delivered worldwide within 24 hours of joining</p>
+            </div>
             <div
-              className="relative w-full max-w-sm mx-auto rounded-3xl p-8"
+              className="relative w-full max-w-md mx-auto rounded-3xl overflow-hidden"
               style={{
-                background: "linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%)",
-                border: "1px solid rgba(168,85,247,0.5)",
-                boxShadow: "0 0 80px rgba(168,85,247,0.3)",
+                background: "linear-gradient(135deg, #1a0a2e 0%, #16213e 35%, #0f3460 65%, #1a0a2e 100%)",
+                border: "1.5px solid rgba(212,175,55,0.6)",
+                boxShadow: "0 0 80px rgba(168,85,247,0.35), 0 0 30px rgba(212,175,55,0.2)",
                 animation: "floatCard 5s ease-in-out infinite",
               }}
             >
-              <div className="flex justify-between items-start mb-8">
-                <div>
-                  <div className="text-purple-300 text-xs tracking-widest font-black">ELON MUSK'S WORLD</div>
-                  <div className="text-white text-xl font-black mt-1" style={{ fontFamily: "Orbitron, sans-serif" }}>VVIP MEMBER</div>
+              {/* Gold shimmer strip at top */}
+              <div style={{ height: "4px", background: "linear-gradient(90deg, #b8860b, #ffd700, #daa520, #ffd700, #b8860b)", backgroundSize: "200% 100%", animation: "aurora 3s ease infinite" }} />
+
+              <div className="p-8">
+                {/* Top row: brand + verified + tier icon */}
+                <div className="flex justify-between items-start mb-6">
+                  <div>
+                    <div className="flex items-center gap-2 mb-1">
+                      <span className="text-yellow-300 text-xs tracking-widest font-black" style={{ fontFamily: "Orbitron, sans-serif" }}>ELON MUSK'S WORLD</span>
+                      {/* Verified green tick */}
+                      <span
+                        className="flex items-center justify-center w-5 h-5 rounded-full text-white text-xs font-black"
+                        style={{ background: "#16a34a", boxShadow: "0 0 8px rgba(34,197,94,0.7)" }}
+                        title="Verified Official Member"
+                      >✓</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <span className="text-white text-2xl font-black" style={{ fontFamily: "Orbitron, sans-serif" }}>VVIP MEMBER</span>
+                    </div>
+                    <div className="flex items-center gap-1.5 mt-1">
+                      <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
+                      <span className="text-green-400 text-xs font-semibold">VERIFIED &amp; ACTIVE</span>
+                    </div>
+                  </div>
+                  {/* Gold diamond badge */}
+                  <div
+                    className="w-16 h-16 rounded-2xl flex items-center justify-center"
+                    style={{ background: "linear-gradient(135deg, #b8860b, #ffd700, #daa520)", boxShadow: "0 0 25px rgba(212,175,55,0.5)" }}
+                  >
+                    <span className="text-black text-3xl font-black">✦</span>
+                  </div>
                 </div>
-                <div
-                  className="w-12 h-12 rounded-full flex items-center justify-center"
-                  style={{ background: "linear-gradient(135deg, #f6d365, #fda085)", boxShadow: "0 0 20px rgba(246,211,101,0.5)" }}
-                >
-                  <span className="text-black text-xl font-black">✦</span>
+
+                {/* Card number */}
+                <div className="text-xl font-mono tracking-[0.3em] text-gray-200 mb-6">
+                  •••• &nbsp;•••• &nbsp;•••• &nbsp;2026
+                </div>
+
+                {/* Member info grid */}
+                <div className="grid grid-cols-3 gap-3 mb-6">
+                  <div>
+                    <div className="text-gray-500 text-xs tracking-widest mb-1">MEMBER NAME</div>
+                    <div className="text-white font-bold text-sm">YOUR NAME</div>
+                  </div>
+                  <div>
+                    <div className="text-gray-500 text-xs tracking-widest mb-1">VALID THRU</div>
+                    <div className="text-white font-bold text-sm">12 / 2031</div>
+                  </div>
+                  <div>
+                    <div className="text-gray-500 text-xs tracking-widest mb-1">MEMBER SINCE</div>
+                    <div className="text-yellow-400 font-bold text-sm">2026</div>
+                  </div>
+                </div>
+
+                {/* Elon Musk signature */}
+                <div className="pt-4" style={{ borderTop: "1px solid rgba(212,175,55,0.25)" }}>
+                  <div className="flex items-end justify-between">
+                    <div>
+                      {/* SVG signature-style text */}
+                      <svg width="160" height="44" viewBox="0 0 160 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 36 C20 10, 30 8, 38 20 C42 28, 38 36, 30 30" stroke="#d4af37" strokeWidth="1.8" fill="none" strokeLinecap="round"/>
+                        <path d="M42 18 C55 6, 68 8, 72 20 C76 32, 66 36, 58 28 C68 26, 76 28, 80 34" stroke="#d4af37" strokeWidth="1.8" fill="none" strokeLinecap="round"/>
+                        <path d="M84 14 C88 8, 96 8, 98 16 C100 24, 94 32, 88 28 C96 26, 104 24, 110 18" stroke="#d4af37" strokeWidth="1.8" fill="none" strokeLinecap="round"/>
+                        <path d="M114 12 L118 36 M114 22 L126 22" stroke="#d4af37" strokeWidth="1.8" fill="none" strokeLinecap="round"/>
+                        <path d="M130 14 C134 6, 145 8, 148 18 C151 28, 144 36, 136 30" stroke="#d4af37" strokeWidth="1.8" fill="none" strokeLinecap="round"/>
+                      </svg>
+                      <div className="text-gray-500 text-xs tracking-widest mt-1">Elon R. Musk — Authorised Signature</div>
+                    </div>
+                    <div className="text-right">
+                      <div className="text-yellow-400 text-xs font-black tracking-widest">WORLD ACCESS</div>
+                      <div className="text-gray-500 text-xs">All Companies</div>
+                    </div>
+                  </div>
                 </div>
               </div>
-              <div className="text-2xl font-mono text-gray-300 tracking-widest mb-6">•••• •••• •••• 2026</div>
-              <div className="grid grid-cols-2 gap-4 text-sm">
-                <div>
-                  <div className="text-gray-500 text-xs tracking-widest">MEMBER NAME</div>
-                  <div className="text-white font-semibold mt-1">YOUR NAME HERE</div>
-                </div>
-                <div>
-                  <div className="text-gray-500 text-xs tracking-widest">VALID THRU</div>
-                  <div className="text-white font-semibold mt-1">12/31</div>
-                </div>
-              </div>
-              <div className="mt-6 pt-5 text-xs text-purple-300 tracking-wider" style={{ borderTop: "1px solid rgba(255,255,255,0.1)" }}>
-                VALID ACROSS ALL ELON MUSK COMPANIES WORLDWIDE
-              </div>
+
+              {/* Gold shimmer strip at bottom */}
+              <div style={{ height: "4px", background: "linear-gradient(90deg, #b8860b, #ffd700, #daa520, #ffd700, #b8860b)", backgroundSize: "200% 100%", animation: "aurora 3s ease infinite reverse" }} />
             </div>
+
             <div className="text-center space-y-2">
               <div className="flex items-center justify-center gap-2 text-green-400 font-semibold">
-                <CheckCircle className="w-4 h-4" /> One-day worldwide delivery of your physical membership card
+                <CheckCircle className="w-4 h-4" /> Verified official card — delivered worldwide within 24 hours
               </div>
-              <div className="text-gray-500 text-sm">Valid across Tesla, SpaceX, xAI, Starlink, Neuralink, and more</div>
+              <div className="text-gray-500 text-sm">Valid across Tesla · SpaceX · xAI · Starlink · Neuralink · X Corp and more</div>
             </div>
           </div>
           <div className="flex justify-center">
@@ -1377,7 +1394,7 @@ export default function Home() {
             <span className="font-black text-white text-2xl tracking-widest" style={{ fontFamily: "Orbitron, sans-serif" }}>
               ELON MUSK'S<span className="text-red-500"> WORLD</span>
             </span>
-            <p className="text-gray-600 text-sm mt-2">The World's Premier Elon Musk Portal · Established 2026</p>
+            <p className="text-gray-600 text-sm mt-2">The World's Premier Elon Musk Portal · Est. 2002</p>
           </div>
           <div className="flex flex-wrap justify-center gap-5 mb-6 text-sm text-gray-600">
             {["Tesla", "SpaceX", "X Corp", "Neuralink", "DOGE", "xAI", "Starlink", "The Boring Company"].map((c) => (
@@ -1395,6 +1412,37 @@ export default function Home() {
           </div>
         </div>
       </footer>
+
+      {/* ── Floating WhatsApp sticky button ── */}
+      <a
+        href={WHATSAPP}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-testid="floating-whatsapp"
+        className="fixed bottom-6 right-6 z-50 flex flex-col items-center gap-1 group"
+        style={{ filter: "drop-shadow(0 0 20px rgba(34,197,94,0.6))" }}
+      >
+        <div
+          className="relative flex items-center justify-center w-16 h-16 rounded-full transition-transform group-hover:scale-110"
+          style={{ background: "linear-gradient(135deg, #16a34a, #15803d)", boxShadow: "0 0 30px rgba(34,197,94,0.5)" }}
+        >
+          {/* Ripple ring */}
+          <span
+            className="absolute inset-0 rounded-full"
+            style={{
+              border: "2px solid rgba(34,197,94,0.6)",
+              animation: "ripple 2s ease-out infinite",
+            }}
+          />
+          <SiWhatsapp className="text-white text-3xl relative z-10" />
+        </div>
+        <div
+          className="text-white text-xs font-black px-2 py-1 rounded-full text-center leading-tight"
+          style={{ background: "rgba(22,163,74,0.9)", backdropFilter: "blur(8px)", boxShadow: "0 2px 12px rgba(34,197,94,0.4)" }}
+        >
+          Instant Reply
+        </div>
+      </a>
     </div>
   );
 }
